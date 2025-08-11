@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jorge Melendez VA LLC</title>
+<style>
+  body {font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px; color: #333;}
+  h1 {color: #0066cc;}
+  p {line-height: 1.5;}
+  footer {margin-top: 40px; font-size: 0.9em; color: #888;}
+</style>
+</head>
+<body>
+<h1>Jorge Melendez VA LLC</h1>
+<p>Providing professional virtual assistant and administrative services to U.S. companies. Based in El Salvador, offering reliable and efficient support tailored to your business needs.</p>
+<h2>Services Offered</h2>
+<ul>
+  <li>Appointment scheduling and calendar management</li>
+  <li>Customer communication and email management</li>
+  <li>Data entry and record keeping</li>
+  <li>Document preparation and follow-up</li>
+</ul>
+<h2>Contact</h2>
+<p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a><br/>
+Phone: [Your phone number]</p>
+<footer>
+&copy; 2025 Jorge Melendez VA LLC
+</footer>
+</body>
+</html>
